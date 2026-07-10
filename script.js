@@ -23,7 +23,7 @@ updateCountdown();
 setInterval(updateCountdown, 1000);
 
 // Replace "#" below with the exact Google Maps share link before publishing.
-const exactGoogleMapsLink = "https://maps.app.goo.gl/pLw4hJFTcUSpzdNG8";
+const exactGoogleMapsLink = "https://maps.app.goo.gl/nWNHzrxZfhxeuZoR8";
 const mapLink = document.getElementById("mapLink");
 mapLink.href = exactGoogleMapsLink;
 mapLink.addEventListener("click", (event) => {
